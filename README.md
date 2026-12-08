@@ -1,7 +1,9 @@
 # lenovo-fan-gui
 
-联想笔记本的风扇与快捷键开关控制工具，**不依赖联想 Nerve Center、Vantage 或任何联想服务**，
+联想拯救者系列游戏本的风扇与快捷键开关控制工具，**不依赖联想 Nerve Center、Vantage 或任何联想服务**，
 直接调用 BIOS 通过 ACPI-WMI 暴露的接口。
+
+开发与实测机型：**联想拯救者 R720**（Legion R720，2017 年）。
 
 图形界面 + 命令行双入口，单个 exe，无需安装任何运行时。
 
@@ -28,6 +30,9 @@ fan-gui  →  WMI (root\wmi)  →  LENOVO_GAMEZONE_DATA  →  ACPI\PNP0C14\GMZN_
 `mygo`（界面库）。没有网络访问，不启动、不查找任何联想进程。
 
 ## 环境要求
+
+本项目全部实测数据来自 **联想拯救者 R720**（Legion R720，2017 年机型），
+其它机型的接口可用性、转速档位、传感器支持可能不同。
 
 - Windows 10 / 11
 - 具备 `LENOVO_GAMEZONE_DATA` WMI 类的联想机型（拯救者等游戏本常见）
@@ -98,7 +103,7 @@ $ .\fan.cmd status
 
 ## 已知限制
 
-本机（Legion 机型）实测结果，其它机型可能不同：
+以下均在**联想拯救者 R720**上实测，其它机型可能不同：
 
 - **`GetCPUTemp` / `GetGPUTemp` 恒返回 0**：固件未实现，界面上已移除。可用的只有 `GetIRTemp`
   （主板红外传感器），显示为「机内温度」。
