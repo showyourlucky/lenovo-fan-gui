@@ -1,0 +1,13 @@
+# 构建产物
+fan-gui.exe
+*.exe
+*.test
+
+# 本地临时目录与回收站
+tmp/
+delete/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,6 @@
+{
+  "name": "fan-gui",
+  "identifier": "dev.local.fangui",
+  "version": "0.1.0",
+  "out": "build"
+}
