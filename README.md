@@ -48,6 +48,16 @@ Get-CimInstance -Namespace root\wmi -ClassName LENOVO_GAMEZONE_DATA |
 
 返回 `Data = 1` 表示支持极致散热。
 
+## 下载
+
+不想编译就直接下载：**[Releases](https://github.com/showyourlucky/lenovo-fan-gui/releases/latest)**
+
+- `fan-gui.exe` — Windows x64，单文件，双击运行（需要管理员权限）
+- 命令行用法请一并下载仓库里的 `fan.cmd`，放在 exe 同目录
+
+exe 没有放进 Git 仓库（16.5 MB 二进制进版本历史会让每次提交都重复一份），统一走 Releases 发布。
+想自己编译见下一节。
+
 ## 构建
 
 ```powershell
